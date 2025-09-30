@@ -48,6 +48,7 @@ import MapaLeaflet from './components/MapaLeaflet'
 import AdicionarLocal from './components/AdicionarLocal'
 import AdminPanel from './AdminPanel';
 import SaoPaulo from './components/SaoPaulo';
+import MonumentosSaoPaulo from './components/MonumentosSaoPaulo';
 
 
 function Router() {
@@ -120,6 +121,7 @@ function Router() {
         <Route path="/adicionar-local" element={<AdicionarLocal />} />
         <Route path="/painel-adm" element={<AdminPanel />} />
         <Route path="/sao-paulo" element={<SaoPaulo />} />
+        <Route path="/monumentos-sao-paulo" element={<MonumentosSaoPaulo />} />
 
       </Routes>
     </BrowserRouter>

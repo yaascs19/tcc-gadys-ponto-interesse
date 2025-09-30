@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import './App.css'
+import { updateFavicon } from './utils/favicon'
 import Login from './Login'
 import AdminPanel from './AdminPanel'
 import Home from './components/Home'
@@ -85,6 +86,7 @@ function App() {
   }
 
   useEffect(() => {
+    updateFavicon()
     if (currentPage === 'login') return
 
     const timer = setTimeout(() => {
@@ -193,7 +195,7 @@ function App() {
       }}>
         <nav className="nav" style={{ display: 'contents' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-            <img src="/logo.png" alt="GADYS" className="logo" style={{height: '40px', background: 'linear-gradient(135deg, #667eea, #764ba2)', borderRadius: '50%', padding: '8px'}} />
+            <img src="/images/logos/logo.png" alt="GADYS" className="logo" style={{height: '40px', background: 'linear-gradient(135deg, #667eea, #764ba2)', borderRadius: '50%', padding: '8px'}} />
             <span style={{ fontSize: '1.5rem', fontWeight: '700', letterSpacing: '1px', color: 'white' }}>GADYS</span>
           </div>
           <div style={{display: 'flex', alignItems: 'center', gap: '1rem'}}>

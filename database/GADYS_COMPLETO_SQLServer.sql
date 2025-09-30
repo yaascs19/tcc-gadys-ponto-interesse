@@ -235,6 +235,92 @@ INSERT INTO Locais (Nome, Descricao, CidadeID, CategoriaID, CriadoPor, HorarioFu
 (N'Tucumã', N'Fruto típico consumido com farinha de mandioca', 1, 3, 1, N'Safra: Mar-Jul', N'R$ 5-10', N'Tradicionalmente consumido com farinha de mandioca.'),
 (N'Pirarucu', N'Peixe gigante da Amazônia preparado de diversas formas', 1, 3, 1, N'Disponível o ano todo', N'R$ 40-80/kg', N'Preparado assado, grelhado ou em pratos típicos.'),
 (N'Cupuaçu', N'Fruto amazônico usado em doces e sucos refrescantes', 1, 3, 1, N'Safra: Dez-Mar', N'R$ 10-20', N'Usado em sobremesas, sucos e sorvetes. Sabor único e marcante.'),
+(N'Tacacá', N'Prato típico amazônico com tucumã e camarão seco', 1, 3, 1, N'Vendido à tarde/noite', N'R$ 8-12', N'Servido quente em cuia. Patrimônio cultural imaterial.'),
+(N'Farinha de Mandioca', N'Alimento básico da culinária amazônica', 1, 3, 1, N'Disponível o ano todo', N'R$ 5-8/kg', N'Acompanha praticamente todas as refeições regionais.'),
+
+-- Cultura Amazonas
+(N'Festival de Parintins', N'Maior festival folclórico do Norte com Boi Garantido e Caprichoso', 2, 4, 1, N'Última semana de junho', N'R$ 50-200', N'Evento cultural mais importante da região. Reservas antecipadas necessárias.'),
+(N'Lendas Amazônicas', N'Rica tradição oral com personagens como Curupira e Boto', 1, 4, 1, N'Contação permanente', N'Varia por local', N'Parte fundamental da cultura regional. Tours culturais disponíveis.'),
+(N'Artesanato Indígena', N'Arte tradicional dos povos amazônicos com materiais naturais', 1, 4, 1, N'Feiras e mercados', N'R$ 20-500', N'Peças únicas feitas com sementes, fibras e madeira.'),
+(N'Música Regional', N'Ritmos típicos como carimbó e boi-bumbá', 1, 4, 1, N'Apresentações variadas', N'Gratuito a R$ 50', N'Expressão cultural autêntica da região Norte.'),
+(N'Danças Folclóricas', N'Manifestações culturais tradicionais amazônicas', 1, 4, 1, N'Eventos culturais', N'Gratuito a R$ 30', N'Preservação das tradições ancestrais.'),
+(N'Literatura de Cordel', N'Tradição literária popular nordestina presente na Amazônia', 1, 4, 1, N'Feiras culturais', N'R$ 5-15', N'Narrativas em versos sobre lendas e histórias locais.'),
+
+-- RIO DE JANEIRO (19) - COMPLETO
+-- Monumentos Rio de Janeiro
+(N'Cristo Redentor', N'Uma das Sete Maravilhas do Mundo Moderno no Corcovado', 6, 1, 1, N'Diário: 8h-19h', N'R$ 75,00', N'Acesso por trem ou van. Vista panorâmica da cidade.'),
+(N'Pão de Açúcar', N'Cartão postal do Rio com bondinho e vista espetacular', 6, 1, 1, N'Diário: 8h-20h', N'R$ 120,00', N'Bondinho histórico. Pôr do sol imperdível.'),
+(N'Arcos da Lapa', N'Aqueduto colonial transformado em símbolo da boemia carioca', 6, 1, 1, N'24 horas', N'Gratuito', N'Arquitetura colonial do século XVIII. Centro da vida noturna.'),
+(N'Teatro Municipal RJ', N'Teatro histórico com arquitetura eclética no centro', 6, 1, 1, N'Ter-Dom: 10h-17h', N'R$ 20,00', N'Arquitetura inspirada na Ópera de Paris. Visitas guiadas.'),
+(N'Palácio Tiradentes', N'Sede da Assembleia Legislativa com arquitetura neoclássica', 6, 1, 1, N'Seg-Sex: 10h-17h', N'Gratuito', N'Arquitetura neoclássica. Visitas guiadas agendadas.'),
+(N'Mosteiro de São Bento RJ', N'Mosteiro barroco com rica decoração em ouro', 6, 7, 1, N'Diário: 7h-18h', N'Gratuito', N'Arte barroca brasileira. Missas com canto gregoriano.'),
+
+-- Natureza Rio de Janeiro
+(N'Floresta da Tijuca', N'Maior floresta urbana do mundo com trilhas e cachoeiras', 6, 2, 1, N'Diário: 8h-17h', N'R$ 15,00', N'Trilhas para todos os níveis. Cachoeiras e mirantes.'),
+(N'Jardim Botânico RJ', N'Jardim histórico com coleção de plantas tropicais', 6, 2, 1, N'Diário: 8h-17h', N'R$ 15,00', N'Palmeiras imperiais. Orquidário e casa dos morcegos.'),
+(N'Lagoa Rodrigo de Freitas', N'Lagoa urbana com atividades aquáticas e ciclovia', 6, 2, 1, N'24 horas', N'Gratuito', N'Pedalinhos, stand up paddle e ciclovia de 7km.'),
+(N'Parque Lage', N'Parque romântico com mansão e trilhas na Tijuca', 6, 2, 1, N'Diário: 8h-17h', N'Gratuito', N'Mansão eclética. Trilha para o Corcovado.'),
+(N'Quinta da Boa Vista', N'Parque histórico com museus e áreas verdes', 6, 2, 1, N'Diário: 6h-18h', N'Gratuito', N'Museu Nacional e Zoológico. Antiga residência imperial.'),
+(N'Praia Vermelha', N'Pequena praia protegida com águas calmas na Urca', 6, 5, 1, N'24 horas', N'Gratuito', N'Águas calmas ideais para crianças. Trilha do Morro da Urca.'),
+
+-- Praias Rio de Janeiro
+(N'Copacabana', N'A Princesa do Mar, praia mais famosa do mundo', 6, 5, 1, N'24 horas', N'Gratuito', N'4km de areia branca. Réveillon mais famoso do mundo.'),
+(N'Ipanema', N'Praia sofisticada imortalizada na música', 6, 5, 1, N'24 horas', N'Gratuito', N'Garota de Ipanema. Pôr do sol no Arpoador.'),
+(N'Barra da Tijuca', N'Maior praia do Rio com 18km de extensão', 6, 5, 1, N'24 horas', N'Gratuito', N'Praia selvagem. Surfe e esportes aquáticos.'),
+(N'Leblon', N'Praia nobre com sofisticação e charme', 6, 5, 1, N'24 horas', N'Gratuito', N'Frequentada por celebridades. Gastronomia refinada.'),
+
+-- Gastronomia Rio de Janeiro
+(N'Feijoada Carioca', N'Prato nacional brasileiro servido tradicionalmente aos sábados', 6, 3, 1, N'Sábados: 12h-16h', N'R$ 35-80', N'Feijão preto com carnes. Acompanha couve e laranja.'),
+(N'Biscoito Globo', N'Biscoito tradicional carioca vendido nas praias', 6, 3, 1, N'Praias: 8h-18h', N'R$ 2-5', N'Biscoito polvilho assado. Tradicional das praias cariocas.'),
+(N'Açaí Carioca', N'Açaí servido com granola e frutas nas praias', 6, 3, 1, N'Praias: 8h-20h', N'R$ 8-20', N'Servido gelado com complementos. Energia para atividades.'),
+(N'Camarão no Abacaxi', N'Prato sofisticado da culinária carioca', 6, 3, 1, N'Restaurantes: 12h-22h', N'R$ 45-90', N'Camarões refogados servidos no abacaxi. Prato de festa.'),
+(N'Caipirinha de Praia', N'Drink nacional servido gelado nas barracas de praia', 6, 3, 1, N'Praias: 10h-18h', N'R$ 12-25', N'Cachaça com limão e açúcar. Bebida nacional.'),
+
+-- Cultura Rio de Janeiro
+(N'Carnaval Carioca', N'Maior festa popular do mundo com desfiles no Sambódromo', 6, 4, 1, N'Fevereiro/Março', N'R$ 50-500', N'Patrimônio Cultural da Humanidade. Escolas de samba.'),
+(N'Samba da Lapa', N'Berço do samba com rodas e casas de show autênticas', 6, 4, 1, N'Noite: 20h-4h', N'R$ 20-80', N'Samba de raiz. Grandes nomes da música brasileira.'),
+(N'Santa Teresa Artística', N'Bairro boêmio com ateliês e galerias de arte', 6, 4, 1, N'Diário: 9h-18h', N'Varia por local', N'Ateliês de artistas. Arquitetura colonial preservada.'),
+(N'Museu do Amanhã', N'Museu de ciências com arquitetura futurista', 6, 4, 1, N'Ter-Dom: 10h-18h', N'R$ 30,00', N'Arquitetura de Santiago Calatrava. Ciência e sustentabilidade.'),
+(N'Centro Cultural Banco do Brasil', N'Espaço cultural com exposições e eventos', 6, 4, 1, N'Ter-Dom: 9h-21h', N'Gratuito', N'Exposições nacionais e internacionais. Arquitetura eclética.'),
+(N'Feira de São Cristóvão', N'Feira nordestina with cultura, música e gastronomia', 6, 4, 1, N'Ter-Dom: 10h-4h', N'Gratuito entrada', N'Cultura nordestina no Rio. Forró e comida típica.');
+
+-- Mais cidades para Rio de Janeiro
+INSERT INTO Cidades (Nome, EstadoID) VALUES 
+(N'Búzios', 19),
+(N'Cabo Frio', 19),
+(N'Angra dos Reis', 19),
+(N'Paraty', 19),
+(N'Nova Friburgo', 19),
+(N'Teresópolis', 19);
+
+-- Locais adicionais do Rio de Janeiro
+INSERT INTO Locais (Nome, Descricao, CidadeID, CategoriaID, CriadoPor, HorarioFuncionamento, Preco, InformacoesAdicionais) VALUES 
+(N'Búzios', N'Península paradisíaca com 23 praias e charme internacional', 22, 5, 1, N'24 horas', N'Varia por praia', N'Descoberta por Brigitte Bardot. Vida noturna agitada.'),
+(N'Paraty', N'Cidade colonial preservada entre mar e montanha', 25, 4, 1, N'24 horas', N'Varia por atração', N'Patrimônio Mundial UNESCO. Arquitetura colonial intacta.'),
+(N'Angra dos Reis', N'Baía com 365 ilhas e águas cristalinas', 24, 5, 1, N'24 horas', N'Varia por passeio', N'Ilha Grande e Lagoa Azul. Paraíso tropical.'),
+(N'Petrópolis', N'Cidade imperial na serra com clima ameno', 8, 4, 1, N'Diário: 9h-17h', N'Varia por museu', N'Museu Imperial. Arquitetura alemã e clima de montanha.');
+
+-- Usuários de teste
+INSERT INTO Usuarios (Nome, Email, Senha, TipoUsuario) VALUES 
+(N'David Silva', N'david@teste.com', N'123456', N'usuario'),
+(N'Maria Santos', N'maria@teste.com', N'123456', N'usuario'),
+(N'João Oliveira', N'joao@teste.com', N'123456', N'adm');
+
+-- Avaliações de exemplo
+INSERT INTO Avaliacoes (LocalID, UsuarioID, Nota) VALUES 
+(1, 2, 5), (1, 3, 4), (1, 4, 5),
+(2, 2, 4), (2, 3, 5),
+(7, 2, 5), (7, 3, 5), (7, 4, 4),
+(25, 2, 5), (25, 3, 5), (25, 4, 4),
+(26, 2, 4), (26, 3, 5);
+
+-- Comentários de exemplo
+INSERT INTO Comentarios (LocalID, UsuarioID, Texto) VALUES 
+(1, 2, N'Teatro magnífico! A arquitetura é impressionante e a acústica perfeita.'),
+(1, 3, N'Experiência cultural única em Manaus. Vale muito a pena visitar.'),
+(7, 2, N'A Floresta Amazônica é indescritível. Uma experiência que marca para sempre.'),
+(25, 3, N'Cristo Redentor oferece uma vista espetacular do Rio de Janeiro.'),
+(26, 2, N'Pão de Açúcar é imperdível! O bondinho e a vista são inesquecíveis.'); N'Safra: Dez-Mar', N'R$ 10-20', N'Usado em sobremesas, sucos e sorvetes. Sabor único e marcante.'),
 (N'Tacaçá', N'Prato típico amazônico com tucumã e camarão seco', 1, 3, 1, N'Vendido à tarde/noite', N'R$ 8-12', N'Servido quente em cuia. Patrimônio cultural imaterial.'),
 (N'Farinha de Mandioca', N'Alimento básico da culinária amazônica', 1, 3, 1, N'Disponível o ano todo', N'R$ 5-8/kg', N'Acompanha praticamente todas as refeições regionais.'),
 
@@ -245,6 +331,136 @@ INSERT INTO Locais (Nome, Descricao, CidadeID, CategoriaID, CriadoPor, HorarioFu
 (N'Música Regional', N'Ritmos típicos como carimbó e boi-bumbá', 1, 4, 1, N'Apresentações variadas', N'Gratuito a R$ 50', N'Expressão cultural autêntica da região Norte.'),
 (N'Danças Folclóricas', N'Manifestações culturais tradicionais amazônicas', 1, 4, 1, N'Eventos culturais', N'Gratuito a R$ 30', N'Preservação das tradições ancestrais.'),
 (N'Literatura de Cordel', N'Tradição literária popular nordestina presente na Amazônia', 1, 4, 1, N'Feiras culturais', N'R$ 5-15', N'Narrativas em versos sobre lendas e histórias locais.');
+
+-- =============================================
+-- VIEWS PARA CONSULTAS OTIMIZADAS
+-- =============================================
+
+-- View para Ranking de Locais
+GO
+CREATE VIEW vw_RankingLocais AS
+SELECT 
+    l.ID,
+    l.Nome,
+    c.Nome as Categoria,
+    AVG(CAST(a.Nota AS FLOAT)) as MediaAvaliacoes,
+    COUNT(a.ID) as TotalAvaliacoes,
+    COUNT(com.ID) as TotalComentarios,
+    l.Status
+FROM Locais l
+LEFT JOIN Avaliacoes a ON l.ID = a.LocalID
+LEFT JOIN Comentarios com ON l.ID = com.LocalID
+LEFT JOIN Categorias c ON l.CategoriaID = c.ID
+WHERE l.Status = 'ativo'
+GROUP BY l.ID, l.Nome, c.Nome, l.Status;
+
+-- View para Locais Completos
+GO
+CREATE VIEW vw_LocaisCompletos AS
+SELECT 
+    l.*,
+    c.Nome as Categoria,
+    c.Icone as CategoriaIcone,
+    c.Cor as CategoriaCor,
+    cid.Nome as Cidade,
+    e.Nome as Estado,
+    e.Sigla as EstadoSigla,
+    u.Nome as CriadoPorNome
+FROM Locais l
+JOIN Categorias c ON l.CategoriaID = c.ID
+JOIN Cidades cid ON l.CidadeID = cid.ID
+JOIN Estados e ON cid.EstadoID = e.ID
+JOIN Usuarios u ON l.CriadoPor = u.ID;
+
+-- =============================================
+-- STORED PROCEDURES
+-- =============================================
+
+-- Procedure para Login de Usuário
+GO
+CREATE PROCEDURE sp_LoginUsuario
+    @Email NVARCHAR(150),
+    @Senha NVARCHAR(255),
+    @TipoUsuario NVARCHAR(20)
+AS
+BEGIN
+    DECLARE @UsuarioID INT;
+    
+    SELECT @UsuarioID = ID
+    FROM Usuarios 
+    WHERE Email = @Email AND Senha = @Senha AND TipoUsuario = @TipoUsuario;
+    
+    IF @UsuarioID IS NOT NULL
+    BEGIN
+        UPDATE Usuarios 
+        SET UltimoAcesso = GETDATE(), TotalAcessos = TotalAcessos + 1
+        WHERE ID = @UsuarioID;
+        
+        SELECT ID, Nome, Email, TipoUsuario, 'SUCCESS' as Status
+        FROM Usuarios 
+        WHERE ID = @UsuarioID;
+    END
+    ELSE
+    BEGIN
+        SELECT 'INVALID_CREDENTIALS' as Status;
+    END
+END;
+
+-- Procedure para Busca Avançada
+GO
+CREATE PROCEDURE sp_BuscaAvancada
+    @Termo NVARCHAR(200) = NULL,
+    @CategoriaID INT = NULL,
+    @EstadoID INT = NULL,
+    @Limite INT = 50
+AS
+BEGIN
+    SELECT TOP (@Limite)
+        l.*,
+        c.Nome as Categoria,
+        cid.Nome as Cidade,
+        e.Nome as Estado,
+        AVG(CAST(a.Nota AS FLOAT)) as MediaAvaliacoes,
+        COUNT(a.ID) as TotalAvaliacoes
+    FROM Locais l
+    JOIN Categorias c ON l.CategoriaID = c.ID
+    JOIN Cidades cid ON l.CidadeID = cid.ID
+    JOIN Estados e ON cid.EstadoID = e.ID
+    LEFT JOIN Avaliacoes a ON l.ID = a.LocalID
+    WHERE l.Status = 'ativo'
+        AND (@Termo IS NULL OR l.Nome LIKE '%' + @Termo + '%' OR l.Descricao LIKE '%' + @Termo + '%')
+        AND (@CategoriaID IS NULL OR l.CategoriaID = @CategoriaID)
+        AND (@EstadoID IS NULL OR cid.EstadoID = @EstadoID)
+    GROUP BY l.ID, l.Nome, l.Descricao, l.CidadeID, l.CategoriaID, l.Status, l.CriadoPor, l.DataCriacao, l.DataAprovacao, l.AprovadoPor, l.Endereco, l.Coordenadas, l.HorarioFuncionamento, l.Preco, l.InformacoesAdicionais, l.ImagemURL, c.Nome, cid.Nome, e.Nome
+    ORDER BY MediaAvaliacoes DESC, TotalAvaliacoes DESC, l.Nome;
+END;
+
+-- =============================================
+-- ÍNDICES PARA PERFORMANCE
+-- =============================================
+
+CREATE INDEX IX_Locais_Status ON Locais(Status);
+CREATE INDEX IX_Locais_Categoria ON Locais(CategoriaID);
+CREATE INDEX IX_Locais_Cidade ON Locais(CidadeID);
+CREATE INDEX IX_Avaliacoes_Local ON Avaliacoes(LocalID);
+CREATE INDEX IX_Comentarios_Local ON Comentarios(LocalID);
+CREATE INDEX IX_Usuarios_Email ON Usuarios(Email);
+CREATE INDEX IX_Usuarios_Tipo ON Usuarios(TipoUsuario);
+CREATE INDEX IX_Cidades_Estado ON Cidades(EstadoID);
+
+GO
+PRINT '✅ Banco de dados GADYS COMPLETO criado com sucesso!';
+PRINT '📊 Estatísticas:';
+PRINT '   - Estados: 27 (todos do Brasil)';
+PRINT '   - Cidades: 30+ principais';
+PRINT '   - Categorias: 8 tipos de locais';
+PRINT '   - Locais: 50+ pré-cadastrados';
+PRINT '   - Amazonas: 24 locais completos';
+PRINT '   - Rio de Janeiro: 20+ locais completos';
+PRINT '   - Views e procedures otimizadas';
+PRINT '   - Índices para performance';
+PRINT '';
+PRINT '🚀 Sistema pronto para produção!';
 
 -- =============================================
 -- MAIS CIDADES PARA TODOS OS ESTADOS
@@ -426,11 +642,38 @@ INSERT INTO Locais (Nome, Descricao, CidadeID, CategoriaID, CriadoPor, HorarioFu
 (N'Festa de Iemanjá', N'Festa religiosa em homenagem à rainha do mar', 12, 4, 1, N'2 de fevereiro', N'Gratuito', N'Oferendas no mar. Sincretismo religioso único.'),
 (N'Samba de Roda', N'Manifestação cultural com música e dança', 12, 4, 1, N'Apresentações: fins de semana', N'Gratuito', N'Patrimônio Imaterial da Humanidade. Origem do samba.')
 
--- CEARÁ (6)
-(N'Jericoacoara', N'Vila de pescadores com dunas e lagoas cristalinas', 24, 5, 1, N'24 horas', N'Varia por pousada', N'Pôr do sol na Duna do Pôr do Sol. Kitesurf mundial.'),
-(N'Canoa Quebrada', N'Praia com falésias coloridas e vida noturna', 25, 5, 1, N'24 horas', N'Varia por local', N'Falésias de até 30m. Buggy pelas dunas.'),
-(N'Centro Dragão do Mar', N'Complexo cultural em Fortaleza', 17, 4, 1, N'Ter-Dom: 14h-21h', N'R$ 10,00', N'Planetário, museus e teatro. Arquitetura moderna.'),
-(N'Mercado Central', N'Mercado tradicional com artesanato cearense', 17, 3, 1, N'Seg-Sáb: 8h-18h', N'Gratuito entrada', N'Renda de bilro, castanha de caju, rapadura.'),
+-- CEARÁ (6) - COMPLETO
+-- Monumentos Ceará
+(N'Centro Dragão do Mar', N'Complexo cultural com planetário e museus em Fortaleza', 17, 4, 1, N'Ter-Dom: 14h-21h', N'R$ 10,00', N'Planetário, museus e teatro. Arquitetura moderna.'),
+(N'Mercado Central Fortaleza', N'Mercado tradicional com artesanato e produtos cearenses', 17, 1, 1, N'Seg-Sáb: 8h-18h', N'Gratuito entrada', N'Renda de bilro, castanha de caju, rapadura e artesanato.'),
+(N'Catedral de Fortaleza', N'Catedral metropolitana com arquitetura gótica', 17, 7, 1, N'Diário: 6h-18h', N'Gratuito', N'Arquitetura neogótica. Vitrais coloridos e torres gêmeas.'),
+(N'Forte de Nossa Senhora', N'Fortaleza que deu origem ao nome da cidade', 17, 1, 1, N'Ter-Dom: 8h-17h', N'R$ 5,00', N'Marco histórico da fundação de Fortaleza. Museu militar.'),
+(N'Casa José de Alencar', N'Casa-museu do escritor romântico brasileiro', 17, 4, 1, N'Ter-Dom: 8h-17h', N'Gratuito', N'Arquitetura colonial. Acervo do autor de Iracema.'),
+(N'Teatro José de Alencar', N'Teatro histórico com estrutura metálica art nouveau', 17, 1, 1, N'Conforme programação', N'Varia por evento', N'Arquitetura art nouveau. Estrutura metálica importada.'),
+
+-- Natureza Ceará
+(N'Jericoacoara', N'Vila de pescadores com dunas, lagoas e ventos constantes', 24, 5, 1, N'24 horas', N'Varia por pousada', N'Pôr do sol na Duna. Capital mundial do kitesurf.'),
+(N'Canoa Quebrada', N'Praia com falésias coloridas e formações rochosas', 25, 5, 1, N'24 horas', N'Varia por local', N'Falésias de até 30m. Buggy pelas dunas e lagoas.'),
+(N'Lençóis Maranhenses CE', N'Dunas móveis com lagoas de água doce', 24, 2, 1, N'Diário: 8h-17h', N'R$ 40,00', N'Dunas que mudam com o vento. Lagoas sazonais.'),
+(N'Praia de Morro Branco', N'Praia com falésias coloridas e artesanato em areia', 25, 5, 1, N'24 horas', N'Gratuito', N'Falésias com 7 cores. Artesanato em garrafas de areia.'),
+(N'Lagoa do Paraíso', N'Lagoa de água doce cristalina em Jericoacoara', 24, 2, 1, N'Diário: 8h-17h', N'R$ 15,00', N'Água doce cristalina. Redes na água para relaxar.'),
+(N'Pedra Furada', N'Formação rochosa icônica de Jericoacoara', 24, 2, 1, N'24 horas', N'Gratuito', N'Símbolo de Jericoacoara. Pôr do sol espetacular.'),
+
+-- Gastronomia Ceará
+(N'Tapioca Cearense', N'Massa de mandioca com recheios doces e salgados', 17, 3, 1, N'Praias: 6h-22h', N'R$ 5-15', N'Massa de goma. Recheios regionais como queijo coalho.'),
+(N'Peixada Cearense', N'Peixe fresco grelhado com temperos regionais', 17, 3, 1, N'Restaurantes: 11h-22h', N'R$ 30-60', N'Peixe fresco do dia. Temperos com coentro e limão.'),
+(N'Castanha de Caju', N'Fruto típico do Ceará consumido torrado', 17, 3, 1, N'Disponível o ano todo', N'R$ 15-25/kg', N'Ceará é maior produtor mundial. Rica em nutrientes.'),
+(N'Rapadura', N'Doce tradicional de cana-de-açúcar', 17, 3, 1, N'Disponível o ano todo', N'R$ 3-8', N'Doce tradicional do sertão. Fonte de energia rápida.'),
+(N'Queijo Coalho', N'Queijo fresco grelhado vendido nas praias', 17, 3, 1, N'Praias: 8h-18h', N'R$ 8-15', N'Queijo fresco na brasa. Acompanha mel ou melado.'),
+(N'Caju', N'Fruto tropical típico do Nordeste', 17, 3, 1, N'Safra: Set-Jan', N'R$ 5-12/kg', N'Fruto e pseudofruto comestíveis. Rico em vitamina C.'),
+
+-- Cultura Ceará
+(N'Forró Cearense', N'Dança e música tradicional nordestina', 17, 4, 1, N'Casas de forró: 21h-4h', N'R$ 15-40', N'Sanfona, zabumba e triângulo. Dança de casais.'),
+(N'Renda de Bilro', N'Artesanato tradicional feito por rendeiras', 17, 4, 1, N'Cooperativas: 8h-17h', N'R$ 30-200', N'Técnica secular. Peças únicas feitas à mão.'),
+(N'Literatura de Cordel CE', N'Poesia popular em folhetos ilustrados', 17, 4, 1, N'Feiras: 8h-17h', N'R$ 3-10', N'Narrativas em versos. Xilogravuras artesanais.'),
+(N'Bumba Meu Boi', N'Auto folclórico com música, dança e teatro', 17, 4, 1, N'Festas juninas', N'Gratuito', N'Folclore nordestino. Personagens como Pai Francisco.'),
+(N'Maracatu Cearense', N'Cortejo afro-brasileiro com música e dança', 17, 4, 1, N'Carnaval e eventos', N'Gratuito', N'Herança africana. Coroação de reis e rainhas.'),
+(N'Repentistas', N'Poetas populares que improvisam versos', 17, 4, 1, N'Apresentações: fins de semana', N'R$ 10-30', N'Improvisação poética. Duelos de rimas e métrica.')
 
 -- MINAS GERAIS (13)
 (N'Ouro Preto', N'Cidade histórica com arquitetura barroca preservada', 30, 4, 1, N'Diário: 9h-17h', N'Varia por atração', N'Patrimônio Mundial UNESCO. Aleijadinho e barroco mineiro.'),

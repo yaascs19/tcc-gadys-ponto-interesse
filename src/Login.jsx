@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import './Login.css'
+import authService from './services/authService'
 
 function Login({ onLogin, isAdminAccess = false }) {
   const navigate = useNavigate()
@@ -16,18 +17,23 @@ function Login({ onLogin, isAdminAccess = false }) {
     
     if (isRegister) {
       if (email && password && password === confirmPassword && name) {
-        // Salvar dados do cadastro
-        const users = JSON.parse(localStorage.getItem('registeredUsers')) || []
-        users.push({ email, password, name, userType })
-        localStorage.setItem('registeredUsers', JSON.stringify(users))
+        const result = await authService.register({
+          nome: name,
+          email,
+          senha: password,
+          tipoUsuario: userType
+        })
         
-        alert('Cadastro realizado com sucesso!')
-        setIsRegister(false)
-        // Limpar campos
-        setEmail('')
-        setPassword('')
-        setConfirmPassword('')
-        setName('')
+        if (result.success) {
+          alert('Cadastro realizado com sucesso!')
+          setIsRegister(false)
+          setEmail('')
+          setPassword('')
+          setConfirmPassword('')
+          setName('')
+        } else {
+          alert(result.error || 'Erro no cadastro')
+        }
       } else if (password !== confirmPassword) {
         alert('Senhas não coincidem!')
       } else {
@@ -35,36 +41,14 @@ function Login({ onLogin, isAdminAccess = false }) {
       }
     } else {
       if (email && password) {
-        // Verificar usuários cadastrados
-        const users = JSON.parse(localStorage.getItem('registeredUsers')) || []
-        const user = users.find(u => u.email === email && u.password === password)
+        const result = await authService.login(email, password)
         
-        if (user) {
-          localStorage.setItem('isLoggedIn', 'true')
-          localStorage.setItem('userType', user.userType)
-          localStorage.setItem('userName', user.name)
-          localStorage.setItem('userEmail', user.email)
-          if (onLogin) onLogin(user.userType, user.name)
-          alert('Login realizado com sucesso!')
-          navigate('/perfil')
-        } else if (email === 'admin@gadys.com' && password === '123' && userType === 'adm') {
-          localStorage.setItem('isLoggedIn', 'true')
-          localStorage.setItem('userType', 'adm')
-          localStorage.setItem('userName', 'Admin')
-          localStorage.setItem('userEmail', email)
-          if (onLogin) onLogin('adm', 'Admin')
-          alert('Login realizado com sucesso!')
-          navigate('/perfil')
-        } else if (email === 'user@gadys.com' && password === '123') {
-          localStorage.setItem('isLoggedIn', 'true')
-          localStorage.setItem('userType', 'usuario')
-          localStorage.setItem('userName', 'Usuário')
-          localStorage.setItem('userEmail', email)
-          if (onLogin) onLogin('usuario', 'Usuário')
+        if (result.success) {
+          if (onLogin) onLogin(result.user.tipoUsuario, result.user.nome)
           alert('Login realizado com sucesso!')
           navigate('/perfil')
         } else {
-          alert('Credenciais inválidas!')
+          alert(result.error || 'Credenciais inválidas!')
         }
       }
     }
@@ -73,7 +57,7 @@ function Login({ onLogin, isAdminAccess = false }) {
   return (
     <div className="login-container">
       <div className="login-form">
-        <img src="/logo.png" alt="GADYS" className="login-logo" />
+        <img src="/images/logos/logo.png" alt="GADYS" className="login-logo" />
         <h2>{isRegister ? 'Cadastrar' : 'Bem-vindo'}</h2>
         <form onSubmit={handleSubmit}>
           {isRegister && (

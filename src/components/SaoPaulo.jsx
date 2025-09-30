@@ -89,7 +89,7 @@ function SaoPaulo() {
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
           <img 
-            src="/logo.png" 
+            src="/images/logos/logo.png" 
             alt="GADYS" 
             style={{
               height: '45px',
@@ -345,7 +345,13 @@ function SaoPaulo() {
                 minWidth: '200px',
                 maxWidth: '250px'
               }}
-              onClick={() => setCategoriaAtiva(categoria.key)}
+              onClick={() => {
+                if (categoria.key === 'monumentos') {
+                  window.location.href = '/monumentos-sao-paulo'
+                } else {
+                  setCategoriaAtiva(categoria.key)
+                }
+              }}
               onMouseOver={(e) => {
                 e.currentTarget.style.transform = 'translateY(-10px) scale(1.05)'
                 e.currentTarget.style.boxShadow = '0 20px 40px rgba(220, 20, 60, 0.3)'

@@ -21,7 +21,7 @@ function Navbar({ darkMode, toggleTheme, userType, setCurrentPage }) {
         alignItems: 'center'
       }}>
         <img 
-          src="/logo.png" 
+          src="/images/logos/logo.png" 
           alt="GADYS" 
           style={{
             height: '40px',
