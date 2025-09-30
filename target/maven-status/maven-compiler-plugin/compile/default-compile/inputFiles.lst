@@ -1,10 +1,12 @@
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/controller/CidadeController.java
+/workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/dto/LoginRequest.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/dto/UsuarioDTO.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/model/Categoria.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/repository/AvaliacaoRepository.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/model/Cidade.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/model/Avaliacao.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/model/Comentario.java
+/workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/config/SecurityConfig.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/repository/EstadoRepository.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/controller/CategoriaController.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/service/CategoriaService.java
@@ -19,6 +21,7 @@
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/controller/EstadoController.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/model/TipoUsuario.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/config/CorsConfig.java
+/workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/dto/LoginResponse.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/repository/LocalRepository.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/dto/LoginDTO.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/util/PasswordUtil.java
@@ -27,6 +30,7 @@
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/GadysApplication.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/service/UsuarioService.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/service/AvaliacaoService.java
+/workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/service/AuthService.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/repository/CategoriaRepository.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/service/ComentarioService.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/service/EstadoService.java
@@ -36,3 +40,4 @@
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/controller/ComentarioController.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/service/LocalService.java
 /workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/model/StatusLocal.java
+/workspaces/tcc-gadys-ponto-interesse/src/main/java/com/gadys/controller/AuthController.java

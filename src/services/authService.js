@@ -1,4 +1,4 @@
-const API_BASE_URL = 'http://localhost:3001/api/auth';
+const API_BASE_URL = '/api/auth';
 
 class AuthService {
   // Login
@@ -14,41 +14,50 @@ class AuthService {
 
       const data = await response.json();
 
-      if (data.success) {
-        localStorage.setItem('token', data.token);
-        localStorage.setItem('user', JSON.stringify(data.user));
+      if (data.sucesso) {
+        const user = {
+          id: data.usuarioId,
+          nome: data.nome,
+          tipoUsuario: data.tipoUsuario
+        };
+        localStorage.setItem('user', JSON.stringify(user));
         localStorage.setItem('isLoggedIn', 'true');
-        localStorage.setItem('userType', data.user.tipoUsuario);
-        localStorage.setItem('userName', data.user.nome);
+        localStorage.setItem('userType', data.tipoUsuario);
+        localStorage.setItem('userName', data.nome);
+        return { success: true, user };
+      } else {
+        return { success: false, error: data.mensagem };
       }
-
-      return data;
     } catch (error) {
-      return { success: false, error: 'Erro de conexão' };
+      return { success: false, error: 'Erro de conexão com o servidor' };
     }
   }
 
   // Registrar usuário
   async register(userData) {
     try {
-      const response = await fetch(`${API_BASE_URL}/register`, {
+      const response = await fetch(`${API_BASE_URL}/cadastrar`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(userData),
+        body: JSON.stringify({
+          nome: userData.nome,
+          email: userData.email,
+          senha: userData.senha,
+          tipoUsuario: userData.tipoUsuario === 'adm' ? 'ADMIN' : 'USUARIO'
+        }),
       });
 
       const data = await response.json();
 
-      if (data.success) {
-        localStorage.setItem('token', data.token);
-        localStorage.setItem('user', JSON.stringify(data.user));
+      if (data.sucesso) {
+        return { success: true, message: data.mensagem };
+      } else {
+        return { success: false, error: data.mensagem };
       }
-
-      return data;
     } catch (error) {
-      return { success: false, error: 'Erro de conexão' };
+      return { success: false, error: 'Erro de conexão com o servidor' };
     }
   }
 
