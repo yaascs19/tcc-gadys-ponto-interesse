@@ -135,7 +135,7 @@ function HomePage() {
                 <a href="#">Paraná</a>
                 <a href="#">Pernambuco</a>
                 <a href="#">Piauí</a>
-                <a href="#">Rio de Janeiro</a>
+                <Link to="/rio-de-janeiro" onClick={() => document.querySelector('.nav-links').classList.remove('active')} style={{ color: 'black', textDecoration: 'none', padding: '0.5rem 1rem', display: 'block' }}>Rio de Janeiro</Link>
                 <a href="#">Rio Grande do Norte</a>
                 <a href="#">Rio Grande do Sul</a>
                 <a href="#">Rondônia</a>

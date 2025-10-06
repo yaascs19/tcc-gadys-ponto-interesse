@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { useEffect } from 'react';
+import useImagePreload from './hooks/useImagePreload';
 import App from './App';
 import HomePage from './components/HomePage';
 import SobrePage from './components/SobrePage';
@@ -49,9 +50,30 @@ import AdicionarLocal from './components/AdicionarLocal'
 import AdminPanel from './AdminPanel';
 import SaoPaulo from './components/SaoPaulo';
 import MonumentosSaoPaulo from './components/MonumentosSaoPaulo';
+import RioDeJaneiro from './components/RioDeJaneiro';
 
 
 function Router() {
+  // Preload das imagens principais das páginas
+  const imagesToPreload = [
+    '/rj.jpeg',
+    '/ama.jpg',
+    '/sp.jpg',
+    'carnaval.jpg',
+    'samba.jpg',
+    'bossa.webp',
+    'maracatu.jpg',
+    'funk.jpg',
+    'rock.webp',
+    'feijoada.jpg',
+    'acairj2.jpg',
+    'caipira.jpeg',
+    'biscoito.webp',
+    'cha-mate-limao-hortela.webp'
+  ];
+  
+  useImagePreload(imagesToPreload);
+  
   useEffect(() => {
     // Cadastrar administrador padrão
     const adminUser = {
@@ -122,6 +144,7 @@ function Router() {
         <Route path="/painel-adm" element={<AdminPanel />} />
         <Route path="/sao-paulo" element={<SaoPaulo />} />
         <Route path="/monumentos-sao-paulo" element={<MonumentosSaoPaulo />} />
+        <Route path="/rio-de-janeiro" element={<RioDeJaneiro />} />
 
       </Routes>
     </BrowserRouter>

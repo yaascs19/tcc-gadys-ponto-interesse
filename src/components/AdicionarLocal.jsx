@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import axios from 'axios'
 
 function AdicionarLocal() {
   const [darkMode, setDarkMode] = useState(() => {
@@ -25,6 +26,7 @@ function AdicionarLocal() {
   
   const [showSuccess, setShowSuccess] = useState(false)
   const [tipoImagem, setTipoImagem] = useState('url')
+  const [loading, setLoading] = useState(false)
 
   const toggleTheme = () => {
     const newDarkMode = !darkMode
@@ -68,45 +70,50 @@ function AdicionarLocal() {
 
   const handleSubmit = async (e) => {
     e.preventDefault()
+    setLoading(true)
     
-    const userName = localStorage.getItem('userName') || 'Usuário Anônimo'
-    const userType = localStorage.getItem('userType')
-    
-    const localData = {
-      id: Date.now(),
-      ...formData,
-      submittedBy: userName,
-      date: new Date().toLocaleDateString('pt-BR'),
-      status: 'pendente'
+    try {
+      const token = localStorage.getItem('token')
+      const userName = localStorage.getItem('userName') || 'Usuário Anônimo'
+      
+      const localData = {
+        ...formData,
+        submittedBy: userName,
+        status: 'pendente'
+      }
+      
+      const response = await axios.post('https://glorious-tribble-pjqg5xgqg9rp36jvx-8080.app.github.dev/api/locais', localData, {
+        headers: {
+          'Authorization': token ? `Bearer ${token}` : '',
+          'Content-Type': 'application/json'
+        }
+      })
+      
+      if (response.data.sucesso) {
+        setShowSuccess(true)
+        setFormData({
+          nome: '',
+          categoria: '',
+          subcategoria: '',
+          cidade: '',
+          estado: '',
+          descricao: '',
+          imagem: '',
+          localizacao: '',
+          coordenadas: '',
+          horario: '',
+          preco: '',
+          infoAdicional: ''
+        })
+        setTimeout(() => setShowSuccess(false), 5000)
+      } else {
+        alert(response.data.mensagem || 'Erro ao adicionar local')
+      }
+    } catch (error) {
+      alert(error.response?.data?.mensagem || 'Erro de conexão com o servidor')
+    } finally {
+      setLoading(false)
     }
-    
-    if (userType === 'adm') {
-      let approvedLocations = JSON.parse(localStorage.getItem('approvedLocations')) || []
-      approvedLocations.push(localData)
-      localStorage.setItem('approvedLocations', JSON.stringify(approvedLocations))
-    } else {
-      let pendingLocations = JSON.parse(localStorage.getItem('pendingLocations')) || []
-      pendingLocations.push(localData)
-      localStorage.setItem('pendingLocations', JSON.stringify(pendingLocations))
-    }
-    
-    setShowSuccess(true)
-    setFormData({
-      nome: '',
-      categoria: '',
-      subcategoria: '',
-      cidade: '',
-      estado: '',
-      descricao: '',
-      imagem: '',
-      localizacao: '',
-      coordenadas: '',
-      horario: '',
-      preco: '',
-      infoAdicional: ''
-    })
-    
-    setTimeout(() => setShowSuccess(false), 5000)
   }
 
   return (
@@ -527,22 +534,23 @@ function AdicionarLocal() {
 
             <button
               type="submit"
+              disabled={loading}
               style={{
                 width: '100%',
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: loading ? '#ccc' : 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
                 color: 'white',
                 border: 'none',
                 padding: '1.5rem',
                 borderRadius: '25px',
                 fontSize: '1.2rem',
                 fontWeight: '600',
-                cursor: 'pointer',
+                cursor: loading ? 'not-allowed' : 'pointer',
                 transition: 'all 0.3s ease',
                 boxShadow: '0 15px 35px rgba(102, 126, 234, 0.4)',
                 letterSpacing: '0.5px'
               }}
             >
-              Adicionar Local
+              {loading ? 'Adicionando...' : 'Adicionar Local'}
             </button>
           </form>
         </section>

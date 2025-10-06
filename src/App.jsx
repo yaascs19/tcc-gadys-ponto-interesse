@@ -5,6 +5,7 @@ import Login from './Login'
 import AdminPanel from './AdminPanel'
 import Home from './components/Home'
 import Amazonas from './components/Amazonas'
+import RioDeJaneiro from './components/RioDeJaneiro'
 import Lugares from './components/Lugares'
 import SobrePage from './components/SobrePage'
 import ContatoPage from './components/ContatoPage'
@@ -169,6 +170,10 @@ function App() {
     return <CristoRedentor setCurrentPage={setCurrentPage} />
   }
   
+  if (currentPage === 'riodejaneiro') {
+    return <RioDeJaneiro setCurrentPage={setCurrentPage} />
+  }
+  
   if (currentPage === 'login') {
     return <Login onLogin={handleLogin} />
   }
@@ -233,7 +238,7 @@ function App() {
             <li><a href="#">Paraná</a></li>
             <li><a href="#">Pernambuco</a></li>
             <li><a href="#">Piauí</a></li>
-            <li><a href="#">Rio de Janeiro</a></li>
+            <li><a href="#" onClick={(e) => {e.preventDefault(); console.log('Clicou Rio de Janeiro'); setCurrentPage('riodejaneiro'); document.querySelector('.nav-links').classList.remove('active')}}>Rio de Janeiro</a></li>
             <li><a href="#">Rio Grande do Norte</a></li>
             <li><a href="#">Rio Grande do Sul</a></li>
             <li><a href="#">Rondônia</a></li>
@@ -242,6 +247,7 @@ function App() {
             <li><a href="#">São Paulo</a></li>
             <li><a href="#">Sergipe</a></li>
             <li><a href="#">Tocantins</a></li>
+            
             <li><a href="#" onClick={() => {setCurrentPage('lugarespage'); document.querySelector('.nav-links').classList.remove('active')}}>Lugares</a></li>
             <li><a href="#" onClick={() => {setCurrentPage('mapapage'); document.querySelector('.nav-links').classList.remove('active')}}>Mapa</a></li>
             <li><a href="#" onClick={(e) => {e.preventDefault(); if (!localStorage.getItem('isLoggedIn')) setCurrentPage('login'); else window.location.href='/adicionar-locais.html'; document.querySelector('.nav-links').classList.remove('active')}}>Adicionar Local</a></li>

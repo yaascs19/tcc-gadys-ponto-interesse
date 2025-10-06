@@ -207,9 +207,10 @@ function SaoPaulo() {
         <section style={{
           textAlign: 'center',
           padding: '8rem 0 6rem',
-          background: darkMode ? 'linear-gradient(135deg, rgba(220, 20, 60, 0.1) 0%, rgba(139, 0, 0, 0.05) 100%)' : 'linear-gradient(135deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.4) 100%)',
+          background: `url('/sp.jpg') center/cover no-repeat, ${darkMode ? 'linear-gradient(135deg, rgba(33, 150, 243, 0.8) 0%, rgba(100, 181, 246, 0.7) 100%)' : 'linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.8) 100%)'}`,
           borderRadius: '0 0 50px 50px',
-          marginBottom: '6rem'
+          marginBottom: '6rem',
+          position: 'relative'
         }}>
           <h1 style={{
             fontSize: 'clamp(2.5rem, 6vw, 4.5rem)',

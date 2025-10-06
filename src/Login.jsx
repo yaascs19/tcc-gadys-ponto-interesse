@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import './Login.css'
-import authService from './services/authService'
+import axios from 'axios'
 
 function Login({ onLogin, isAdminAccess = false }) {
   const navigate = useNavigate()
@@ -11,46 +11,71 @@ function Login({ onLogin, isAdminAccess = false }) {
   const [isRegister, setIsRegister] = useState(false)
   const [confirmPassword, setConfirmPassword] = useState('')
   const [name, setName] = useState('')
+  const [loading, setLoading] = useState(false)
 
   const handleSubmit = async (e) => {
     e.preventDefault()
+    setLoading(true)
     
-    if (isRegister) {
-      if (email && password && password === confirmPassword && name) {
-        const result = await authService.register({
-          nome: name,
-          email,
-          senha: password,
-          tipoUsuario: userType
-        })
-        
-        if (result.success) {
-          alert('Cadastro realizado com sucesso!')
-          setIsRegister(false)
-          setEmail('')
-          setPassword('')
-          setConfirmPassword('')
-          setName('')
+    try {
+      if (isRegister) {
+        if (email && password && password === confirmPassword && name) {
+          const response = await axios.post('/api/auth/cadastrar', {
+            nome: name,
+            email,
+            senha: password,
+            tipoUsuario: userType === 'adm' ? 'ADMIN' : 'USUARIO'
+          })
+          
+          if (response.data.sucesso) {
+            alert('Cadastro realizado com sucesso!')
+            setIsRegister(false)
+            setEmail('')
+            setPassword('')
+            setConfirmPassword('')
+            setName('')
+          } else {
+            alert(response.data.mensagem || 'Erro no cadastro')
+          }
+        } else if (password !== confirmPassword) {
+          alert('Senhas não coincidem!')
         } else {
-          alert(result.error || 'Erro no cadastro')
+          alert('Preencha todos os campos!')
         }
-      } else if (password !== confirmPassword) {
-        alert('Senhas não coincidem!')
       } else {
-        alert('Preencha todos os campos!')
-      }
-    } else {
-      if (email && password) {
-        const result = await authService.login(email, password)
-        
-        if (result.success) {
-          if (onLogin) onLogin(result.user.tipoUsuario, result.user.nome)
-          alert('Login realizado com sucesso!')
-          navigate('/perfil')
-        } else {
-          alert(result.error || 'Credenciais inválidas!')
+        if (email && password) {
+          const response = await axios.post('/api/auth/login', {
+            email,
+            senha: password
+          })
+          
+          if (response.data.sucesso) {
+            const user = {
+              id: response.data.usuarioId,
+              nome: response.data.nome,
+              tipoUsuario: response.data.tipoUsuario
+            }
+            
+            if (response.data.token) {
+              localStorage.setItem('token', response.data.token)
+            }
+            localStorage.setItem('user', JSON.stringify(user))
+            localStorage.setItem('isLoggedIn', 'true')
+            localStorage.setItem('userType', response.data.tipoUsuario)
+            localStorage.setItem('userName', response.data.nome)
+            
+            if (onLogin) onLogin(response.data.tipoUsuario, response.data.nome)
+            alert('Login realizado com sucesso!')
+            navigate('/perfil')
+          } else {
+            alert(response.data.mensagem || 'Credenciais inválidas!')
+          }
         }
       }
+    } catch (error) {
+      alert(error.response?.data?.mensagem || 'Erro de conexão com o servidor')
+    } finally {
+      setLoading(false)
     }
   }
 
@@ -102,7 +127,9 @@ function Login({ onLogin, isAdminAccess = false }) {
               <option value="adm">Administrador</option>
             </select>
           )}
-          <button type="submit">{isRegister ? 'Cadastrar' : 'Entrar'}</button>
+          <button type="submit" disabled={loading}>
+            {loading ? 'Carregando...' : (isRegister ? 'Cadastrar' : 'Entrar')}
+          </button>
         </form>
         {!isAdminAccess && (
           <p className="toggle-form">
