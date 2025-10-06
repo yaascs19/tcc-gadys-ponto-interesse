@@ -224,7 +224,6 @@ function App() {
             <li><a href="#">Alagoas</a></li>
             <li><a href="#">Amapá</a></li>
             <li><a href="/amazonas.html">Amazonas</a></li>
-            <li><a href="#">Bahia</a></li>
             <li><a href="#">Ceará</a></li>
             <li><a href="#">Distrito Federal</a></li>
             <li><a href="#">Espírito Santo</a></li>
